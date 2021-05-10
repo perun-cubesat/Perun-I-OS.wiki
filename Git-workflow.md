@@ -11,7 +11,7 @@ Our Git workflow is based on _Git Feature Branch Workflow_.
 
 ## Git Feature Branch Workflow
 
-Main idea of this workflow is one feature/module = one branch. Instead of committing directly to master, developer creates a new branch for each feature. Master (main) branch only contains completed features. After feature is completed open **pull request**. Pull request allow team to discuss on changes and manage code conflicts.
+Main idea of this workflow is one feature/module = one branch. Instead of committing directly to master, developer creates a new branch for each feature. Master (main) branch only contains completed features. After feature is completed open **pull request**. Pull request allows team to discuss on changes and manage code conflicts.
 
 Workflow in short:
 1.	Ticket is assigned to you. Ticket contains feature that needs to be implemented or bug that needs to be fixed
