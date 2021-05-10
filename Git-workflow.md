@@ -2,6 +2,7 @@
 
 This page assumes that you are already familiar with source control tool Git. If not please check following links for quick start:
 [Youtube - Git tutorial](https://www.youtube.com/watch?v=SWYqp7iY_Tc)
+
 [Youtube - Git in Visual Studio Code](https://www.youtube.com/watch?v=wMqukSKYcvU)
 
 Our Git workflow is based on _Git Feature Branch Workflow_.
@@ -22,5 +23,7 @@ Workflow in short:
 
 Further reading:
 [More detailed explanation of workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)
+
 [Youtube - Explanation of workflow strategies](https://www.youtube.com/watch?v=aJnFGMclhU8)
+
 [Youtube - workflow explanation with examples](https://www.youtube.com/watch?v=Lj_jAFwofLs)
