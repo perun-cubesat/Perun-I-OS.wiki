@@ -22,6 +22,7 @@ Workflow in short:
 
 
 Further reading:
+
 [More detailed explanation of workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)
 
 [Youtube - Explanation of workflow strategies](https://www.youtube.com/watch?v=aJnFGMclhU8)
