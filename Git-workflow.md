@@ -5,6 +5,8 @@ This page assumes that you are already familiar with source control tool Git. If
 
 [Youtube - Git in Visual Studio Code](https://www.youtube.com/watch?v=wMqukSKYcvU)
 
+Also if you don't like how source control is implemented in VS Code you can use other tools like GitHub Desktop work committing your work. 
+
 Our Git workflow is based on _Git Feature Branch Workflow_.
 
 ## Git Feature Branch Workflow
